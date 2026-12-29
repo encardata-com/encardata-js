@@ -137,6 +137,7 @@ See the current prices at [encardata.com/pricing](https://encardata.com/pricing)
 ## Links
 
 - Encar API overview: https://encardata.com/encar-api
+- Guide and recipes for this client: https://encar.dev/javascript/
 - Interactive docs: https://api.encardata.com/v1/docs
 - OpenAPI spec: https://api.encardata.com/v1/openapi.json
 - Python client: https://github.com/encardata-com/encardata-python (`pip install encardata`)
